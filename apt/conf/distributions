@@ -1,0 +1,7 @@
+Origin: switchboard
+Label: switchboard
+Codename: stable
+Architectures: amd64 arm64 armhf
+Components: main
+Description: switchboard package repository
+SignWith: 6CDA45BC378A7941
