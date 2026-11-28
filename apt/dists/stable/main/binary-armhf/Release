@@ -1,0 +1,5 @@
+Component: main
+Origin: switchboard
+Label: switchboard
+Architecture: armhf
+Description: switchboard package repository

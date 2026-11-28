@@ -1,0 +1,5 @@
+Component: main
+Origin: switchboard
+Label: switchboard
+Architecture: amd64
+Description: switchboard package repository
