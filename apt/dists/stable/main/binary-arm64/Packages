@@ -1,16 +1,16 @@
 Package: switchboard
-Version: 0.3.1
+Version: 0.4.0
 Architecture: arm64
 Maintainer: jagottsicher <jagottsicher@gmx.net>
-Installed-Size: 10540
+Installed-Size: 10806
 Depends: screen
 Homepage: https://github.com/jagottsicher/switchboard
 Priority: optional
 Section: 
-Filename: pool/main/s/switchboard/switchboard_0.3.1_arm64.deb
-Size: 4147710
-SHA256: 1f70e3cea6e3918562fec9ba96cb7cc8ca3ae39b54b5ae5a78d6d694c4e7531f
-SHA1: c08a3bac0e88ebff992a9b552b8fc4915dee0b1d
-MD5sum: bcc5ba56382221fdd116c8925f1547fc
+Filename: pool/main/s/switchboard/switchboard_0.4.0_arm64.deb
+Size: 4225538
+SHA256: 00c6e8e825215deb892d7da510777a065c7f00bebac93b424d03668fe2d294c7
+SHA1: 646bafb07e5abd95c3c908c27c82d3150ed59c02
+MD5sum: 897e047e6d0b6054e3f75f22a6ba9c3c
 Description: Control room for coding agents running in GNU screen sessions: see their status, look at their screens, send input, answer their dialogs and attach when needed.
 
