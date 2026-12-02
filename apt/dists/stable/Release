@@ -1,37 +1,37 @@
 Origin: switchboard
 Label: switchboard
 Codename: stable
-Date: Wed, 02 Dec 2026 14:49:09 UTC
+Date: Wed, 02 Dec 2026 15:08:23 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: switchboard package repository
 MD5Sum:
- 04d8d3c3f3f8234c293dd157429dd5ce 637 main/binary-amd64/Packages
- ef6faca7c15e72e997297b00c95f4988 444 main/binary-amd64/Packages.gz
+ f34d62410e12f04f61f1ea568e86497f 637 main/binary-amd64/Packages
+ 378ebf876d415bf766187a0cf8d00b76 442 main/binary-amd64/Packages.gz
  b728942e1298e6bd753a36fc0a3ca136 119 main/binary-amd64/Release
- dc2b1b0d26ed1ce42053f1237fe84c0d 637 main/binary-arm64/Packages
- 1b2cf847d334983e79729e11dda38643 440 main/binary-arm64/Packages.gz
+ 03b2c31992b06b1184ab690b60bcc400 637 main/binary-arm64/Packages
+ b0db96cb054c1b77ed391b8aba7614ba 443 main/binary-arm64/Packages.gz
  cbc5753097d36e27252831a49e648323 119 main/binary-arm64/Release
- 3c09f5da1def0bdf8f252511b5cb7e45 637 main/binary-armhf/Packages
- 41dbc090ffadb049917d4aacf50cac0d 440 main/binary-armhf/Packages.gz
+ 1117df69732f2e33d8fbfd31d08f0b5d 637 main/binary-armhf/Packages
+ c471fcf5a15bfebab9eccf4420aaeddb 443 main/binary-armhf/Packages.gz
  ffffe90198c476a47f4395ac0c003d95 119 main/binary-armhf/Release
 SHA1:
- b1790eebe115bc88ccbf566eef28d3a289f02c02 637 main/binary-amd64/Packages
- 2523440b412fd8b07b0e3795c6d8c285ea72128b 444 main/binary-amd64/Packages.gz
+ a104bd1d036e857573555874241ac1414fa32115 637 main/binary-amd64/Packages
+ 50e2ffcca7069aef09977893c0c0fe12f7f0937d 442 main/binary-amd64/Packages.gz
  57e1b964b14b0fc6334f57610ea249d22ff0d4b2 119 main/binary-amd64/Release
- a3e85a0f9f2c5fd5328a5eb8d843e9a336c9d812 637 main/binary-arm64/Packages
- 2effc02e880f0f881dd4699c662aa6b22c866622 440 main/binary-arm64/Packages.gz
+ ecaf9d4101d09a7d1e7646d2c747b969602b0467 637 main/binary-arm64/Packages
+ 500399f989ff6dc30f21c9d9cb646f59f68ed975 443 main/binary-arm64/Packages.gz
  4330368c2c826449f87c0b0d1e317477b41badba 119 main/binary-arm64/Release
- 2f092166afb5000fd60b0b32f947cc503b678268 637 main/binary-armhf/Packages
- 2f7c76b2e7ed67fc9a434c1edaee34818a587982 440 main/binary-armhf/Packages.gz
+ e915b88be112020acb9e79cadd14d32075d0dc4a 637 main/binary-armhf/Packages
+ 5a410656920274331a951297dcb5900dc23380a3 443 main/binary-armhf/Packages.gz
  7530cb6186000bae5c3a8133ffa23e9760f13f2c 119 main/binary-armhf/Release
 SHA256:
- adbc9a7c4e49e394b034603dbc983ef5e664bc1733e538ce3c2e7e1505e3bf3c 637 main/binary-amd64/Packages
- fae234a0c36223cbdc049165c4f395f1c9e84196cc25612e0467f1a50c757312 444 main/binary-amd64/Packages.gz
+ eb562a719f3f9ae41ea4f37f8a14846fc7a9964a403988ad9613390a18f7939a 637 main/binary-amd64/Packages
+ d5cb2829e1751f88630dde655cc4f90312bc33168ef7e8d6158a73d7c16a155f 442 main/binary-amd64/Packages.gz
  7e1bc7878a2d84231cdaf61cad8cf5fa50decd17beadaa06418a07157e18d2ed 119 main/binary-amd64/Release
- 12308e051de4993b27c03ec6acf4a760fcdc549cb1dba181c427d19e2ecd6d9b 637 main/binary-arm64/Packages
- 8c6f18221ed767713a0d5e90b078f4c1c9d33871bf4d6a573c03b594364c5685 440 main/binary-arm64/Packages.gz
+ cbf690da4882e384bac9da0e3c64b752253d573ca4bae100f1a4f01a78ec044b 637 main/binary-arm64/Packages
+ e705e38ec597438bfd33daeee00bbe017afcba94b702276a4e2d8bef90d5df70 443 main/binary-arm64/Packages.gz
  63e962f9e2342beace7bfa059ed245521fb0b89defc7f40baa662b6e58fa8b48 119 main/binary-arm64/Release
- 3fef845751bd956a358f2549e42a8a2f968e015802e2e96390d8acbd09ea6ec6 637 main/binary-armhf/Packages
- 2daa88bdd2cdfa3c6bc1395e3246248a03a58eb9f9bd4c7d6c9a61a80639c55c 440 main/binary-armhf/Packages.gz
+ e4eae3472de527370a8eb6f6fa13143e5c5fa8162734d55a66dd4b75d38bf206 637 main/binary-armhf/Packages
+ d23c204143f6f1a1e25ee63f369bbdb7ad139340f7cdcba261f0d9fd79800a87 443 main/binary-armhf/Packages.gz
  a2d45614e5e05d79533c17b684915293d8b6650a6b9648ce95dac63c71cb9203 119 main/binary-armhf/Release
