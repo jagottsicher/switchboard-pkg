@@ -14,3 +14,21 @@ SHA1: 4f82d344524de5e33d0238c5e031743c0900bb98
 MD5sum: 7e0b2c8b7d52cb0156acc74eac160bfe
 Description: Control room for coding agents running in GNU screen sessions: see their status, look at their screens, send input, answer their dialogs and attach when needed.
 
+Package: switchboard-ai-tui
+Version: 0.10.0
+Architecture: amd64
+Maintainer: jagottsicher <jagottsicher@gmx.net>
+Installed-Size: 12636
+Replaces: switchboard (<< 0.10.0)
+Depends: screen
+Conflicts: switchboard (<< 0.10.0)
+Homepage: https://github.com/jagottsicher/switchboard
+Priority: optional
+Section: 
+Filename: pool/main/s/switchboard-ai-tui/switchboard-ai-tui_0.10.0_amd64.deb
+Size: 4997234
+SHA256: b37329b47cff6b83173eda37d61bada98c525aba6599dbb03d8430e7bc55303c
+SHA1: 00b6ba1e7a119aa6a4179c99cf32bbcbdc9c60bd
+MD5sum: f4cfe4b4b114a06682a922952649c4f4
+Description: Control room for coding agents running in GNU screen sessions: see their status, look at their screens, send input, answer their dialogs and attach when needed.
+
