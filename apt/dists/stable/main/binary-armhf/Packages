@@ -1,5 +1,5 @@
 Package: switchboard-tui
-Version: 0.17.0
+Version: 0.18.0
 Architecture: armhf
 Maintainer: jagottsicher <jagottsicher@gmx.net>
 Installed-Size: 12711
@@ -9,10 +9,10 @@ Conflicts: switchboard (<< 0.10.0), switchboard-ai-tui (<< 0.12.0)
 Homepage: https://github.com/jagottsicher/switchboard
 Priority: optional
 Section: 
-Filename: pool/main/s/switchboard-tui/switchboard-tui_0.17.0_armhf.deb
-Size: 5096430
-SHA256: de87e46445813aa3ea2b4502986f890e2272af74d5984126835cbca8005750dc
-SHA1: 8eb456ed52cee041595191b491f2bd08a98817fd
-MD5sum: e64ef431bf6c65409abdfed959b5a526
+Filename: pool/main/s/switchboard-tui/switchboard-tui_0.18.0_armhf.deb
+Size: 5100708
+SHA256: 834797feca43e77abf6f75cfb65a1d953886651e541866c183a0ae3b269604c4
+SHA1: 549452e58a35f942bc8f4e9d369f3fe6eeded0c2
+MD5sum: db5668e723306b678f986141e96bedbf
 Description: Control room for coding agents running in GNU screen sessions: see their status, look at their screens, send input, answer their dialogs and attach when needed.
 
