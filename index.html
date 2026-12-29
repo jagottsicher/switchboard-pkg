@@ -9,7 +9,7 @@
 <style>
 body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0f14;color:#dbe4ec;max-width:720px;margin:60px auto;padding:0 20px;line-height:1.6}
 h1{color:#fff}
-code,pre{background:#15191f;padding:2px 6px;border-radius:4px;color:#dbe4ec;display:block;white-space:pre-wrap;padding:16px;margin:12px 0}
+code,pre{background:#15191f;padding:2px 6px;border-radius:4px;color:#dbe4ec;display:block;white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;margin:12px 0}
 a{color:#5fe085}
 .logo{display:block;width:200px;margin:0 auto 24px;border-radius:14px}
 </style>
@@ -23,9 +23,9 @@ a{color:#5fe085}
 <pre>curl -fsSL https://pkg.switchboard.jens-schendel.com/signing-key.asc | sudo gpg --dearmor -o /usr/share/keyrings/switchboard.gpg
 echo "deb [signed-by=/usr/share/keyrings/switchboard.gpg] https://pkg.switchboard.jens-schendel.com/apt stable main" | sudo tee /etc/apt/sources.list.d/switchboard.list
 sudo apt update
-sudo apt install switchboard</pre>
+sudo apt install switchboard-tui</pre>
 
-<h2>Fedora / RHEL / openSUSE (dnf/zypper)</h2>
+<h2>Fedora / RHEL (dnf)</h2>
 <pre>sudo rpm --import https://pkg.switchboard.jens-schendel.com/signing-key.asc
 sudo tee /etc/yum.repos.d/switchboard.repo &lt;&lt;'EOF'
 [switchboard]
@@ -35,7 +35,24 @@ enabled=1
 gpgcheck=1
 gpgkey=https://pkg.switchboard.jens-schendel.com/signing-key.asc
 EOF
-sudo dnf install switchboard</pre>
+sudo dnf install switchboard-tui</pre>
+
+<h2>openSUSE (zypper)</h2>
+<pre>sudo rpm --import https://pkg.switchboard.jens-schendel.com/signing-key.asc
+sudo tee /etc/zypp/repos.d/switchboard.repo &lt;&lt;'EOF'
+[switchboard]
+name=switchboard
+baseurl=https://pkg.switchboard.jens-schendel.com/rpm/stable/$basearch
+enabled=1
+priority=90
+pkg_gpgcheck=1
+repo_gpgcheck=0
+gpgkey=https://pkg.switchboard.jens-schendel.com/signing-key.asc
+EOF
+sudo zypper refresh
+sudo zypper install switchboard-tui</pre>
+
+<p>The package is called <strong>switchboard-tui</strong>, because distributions ship an unrelated package named switchboard. The program itself is still <strong>switchboard</strong>, with <strong>swb</strong> as its short name.</p>
 
 <p>Signing key: <a href="/signing-key.asc">signing-key.asc</a></p>
 <p>Source and issues: <a href="https://github.com/jagottsicher/switchboard">github.com/jagottsicher/switchboard</a></p>
