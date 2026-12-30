@@ -1,18 +1,18 @@
 Package: switchboard-tui
-Version: 0.20.2
+Version: 0.21.0
 Architecture: arm64
 Maintainer: jagottsicher <jagottsicher@gmx.net>
-Installed-Size: 12794
+Installed-Size: 12924
 Replaces: switchboard (<< 0.10.0), switchboard-ai-tui (<< 0.12.0)
 Depends: screen
 Conflicts: switchboard (<< 0.10.0), switchboard-ai-tui (<< 0.12.0)
 Homepage: https://github.com/jagottsicher/switchboard
 Priority: optional
 Section: 
-Filename: pool/main/s/switchboard-tui/switchboard-tui_0.20.2_arm64.deb
-Size: 4972810
-SHA256: 367ab046a47065dcc2b3c6472b3f4893f731ab231b23d33a700e853c85110a01
-SHA1: 5b56e5904bcf3fd782403e1cdc849bf9fc227c0f
-MD5sum: 339f154de205a5b17b983e158dac6fb8
+Filename: pool/main/s/switchboard-tui/switchboard-tui_0.21.0_arm64.deb
+Size: 5002982
+SHA256: dead1fcb1b28a23d3eae57bbdcb9e1b2b2aec360c6983ba65e54515b3ec0b530
+SHA1: 742f455edc4a3724820887426c67443aedaa1186
+MD5sum: d71891b8d0997adba1357612fb64a908
 Description: Control room for coding agents running in GNU screen sessions: see their status, look at their screens, send input, answer their dialogs and attach when needed.
 
