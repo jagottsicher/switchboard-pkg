@@ -1,5 +1,5 @@
 Package: switchboard-tui
-Version: 0.27.1
+Version: 0.27.2
 Architecture: armhf
 Maintainer: jagottsicher <jagottsicher@gmx.net>
 Installed-Size: 13978
@@ -9,10 +9,10 @@ Conflicts: switchboard (<< 0.10.0), switchboard-ai-tui (<< 0.12.0)
 Homepage: https://github.com/jagottsicher/switchboard
 Priority: optional
 Section: 
-Filename: pool/main/s/switchboard-tui/switchboard-tui_0.27.1_armhf.deb
-Size: 5527562
-SHA256: e50ffb3f3bae6f8733788f97b6e7e033f1e3fed1e2c895b3ce4ce8ae6bc45777
-SHA1: 86944942c18e9a69e6b7a38c004452b0e3e281bc
-MD5sum: 50529c3ce1fb1f9818e3cc81df43e4fa
+Filename: pool/main/s/switchboard-tui/switchboard-tui_0.27.2_armhf.deb
+Size: 5527526
+SHA256: e8b3ee81726c19091eed3455c77eb19d5fd2986bdfe05518ca625af945a10306
+SHA1: 5c32c2d8fe2c73a0f834f82bab4e1d32fcbabf45
+MD5sum: b48023295633b448f827f22a09b526cb
 Description: Control room for coding agents running in tmux, GNU screen and herdr-core: see their status, look at their screens, send input, answer their dialogs and attach when needed.
 
